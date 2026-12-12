@@ -17,11 +17,11 @@
       "name": "Coasters Park",
       "icon": "coasters-park",
       "description": "",
-      "status": "engineering",
+      "status": "open",
       "allDay": false,
-      "open": "10:00",
-      "close": "19:00",
-      "note": "",
+      "open": "11:00",
+      "close": "17:00",
+      "note": "Christmas Event",
       "reopensAt": ""
     },
     {
